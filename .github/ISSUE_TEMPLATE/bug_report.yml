@@ -1,0 +1,44 @@
+name: Bug report
+description: 报告一个可复现的问题
+title: '[Bug] '
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈。请先确认问题仍能在最新 `main` 分支复现。
+  - type: textarea
+    id: summary
+    attributes:
+      label: 问题描述
+      description: 请说明实际发生了什么，以及你期望发生什么。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. 打开……
+        2. 导入……
+        3. 点击……
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 环境
+      options:
+        - Windows / Chrome
+        - macOS / Chrome
+        - Android / Chrome
+        - iOS / Safari
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 截图、日志或示例文件
+      description: 请移除个人信息，不要上传真实敏感图片。

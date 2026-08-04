@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+.pnp/
+
+# Build and test output
+dist/
+build/
+coverage/
+.vite/
+storybook-static/
+playwright-report/
+test-results/
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Local tooling state
+.codegraph/
+.DS_Store
+Thumbs.db
